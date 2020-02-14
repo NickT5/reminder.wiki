@@ -36,7 +36,7 @@ from os import environ
 app.config['SQLALCHEMY_DATABASE_URI'] = environ.get('DATABASE_URL')
 ```
 It reads the database url from the environment variable and sets the sqlalchemy database.
-This [youtube video](https://www.youtube.com/watch?v=FKy21FnjKS0) gives a good explanation on how to deploy your app on Heroku. Don't forget to install the postgresql driver (`pip install psycop2`) and adding it to your requirements.txt .
+This [Youtube video](https://www.youtube.com/watch?v=FKy21FnjKS0) gives a good explanation on how to deploy your app on Heroku. Don't forget to install the postgresql driver (`pip install psycop2`) and adding it to your requirements.txt .
 
 ## Seperate development and production
 We can use environment variables to keep our development and production apps separate but still working.
@@ -53,3 +53,5 @@ On Windows:
 
 On Unix:
 `export MODE=development`
+
+This [Youtube video](https://www.youtube.com/watch?v=7RWro4VF_9c) gives a good explanation of environment variables with Flask.
