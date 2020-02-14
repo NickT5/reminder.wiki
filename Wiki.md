@@ -36,6 +36,14 @@ from os import environ
 app.config['SQLALCHEMY_DATABASE_URI'] = environ.get('DATABASE_URL')
 ```
 It reads the database url from the environment variable and sets the sqlalchemy database.
+
+3. Create the database table(s): 
+```
+heroku run python
+from app import db
+db.create_all()
+db.session.commit()
+```
 This [Youtube video](https://www.youtube.com/watch?v=FKy21FnjKS0) gives a good explanation on how to deploy your app on Heroku. Don't forget to install the postgresql driver (`pip install psycop2`) and adding it to your requirements.txt .
 
 ## Seperate development and production
